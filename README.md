@@ -1,86 +1,84 @@
 <div align="center">
 
 <!-- Dynamic Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=LAW%20%C3%97%20AI%20ENGINEERING&fontSize=50&fontAlignY=38&desc=Bridging%20Law,%20AI%20Agents%20and%20Full-Stack%20Systems&descAlignY=58&descFontSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=210&section=header&text=DUKJOON%20JUNG&fontSize=50&fontAlignY=38&desc=Technical%20Enablement%20Lead%20%C2%B7%20Full-Stack%20AI%20Builder%20(Seoul)&descAlignY=58&descFontSize=18" width="100%" />
 
 <!-- Animated Typing Tagline -->
-<a href="https://github.com/dukjoon">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Law+%C3%97+AI+Engineering;AI+Agent+Governance+%26+Full-Stack+Systems;Building+Safe+%26+Scalable+Web+Architectures" alt="Typing SVG" />
+<a href="https://github.com/dukjoon/openai-agentic-security-harness">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=10A37F&center=true&vCenter=true&width=720&lines=Enterprise+AI+Enablement+%26+OpenAI+Codex+Workshops;Fail-Closed+OpenAI+Responses+API+%26+MCP+Guardrails;Production+Python+%2F+TypeScript+Systems+%26+Evals" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/dukjoon?label=Follow&style=social)](https://github.com/dukjoon)
-[![Profile Views](https://komarev.com/ghpvc/?username=dukjoon&label=Profile%20Views&color=7aa2f7&style=flat-square)](https://github.com/dukjoon)
+[![Profile Views](https://komarev.com/ghpvc/?username=dukjoon&label=Profile%20Views&color=0f766e&style=flat-square)](https://github.com/dukjoon)
 [![Email](https://img.shields.io/badge/Contact-jungdukjoon%40gmail.com-0078D4?style=flat-square&logo=gmail&logoColor=white)](mailto:jungdukjoon@gmail.com)
-[![GitHub Student](https://img.shields.io/badge/GitHub-Student%20Developer%20Pack-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dukjoon)
+[![Featured Repo](https://img.shields.io/badge/Featured-openai--agentic--security--harness-10A37F?style=flat-square&logo=openai&logoColor=white)](https://github.com/dukjoon/openai-agentic-security-harness)
+[![Workshop Playbook](https://img.shields.io/badge/Playbook-90--Min_Enterprise_Workshop-0F766E?style=flat-square)](https://github.com/dukjoon/openai-agentic-security-harness/blob/main/docs/ENABLEMENT_WORKSHOP_PLAYBOOK.md)
 
 <br/>
 
-> *"법학적 사고의 논리성과 엄밀함을 바탕으로, 안전하고 확장 가능한 AI Agent & Web 생태계를 구축합니다."*
+> *"Turning frontier AI—OpenAI Codex, Responses API, and agentic workflows—into durable, evaluated, safe enterprise capability."*  
+> *"법학적 사고의 엄밀함과 풀스택 엔지니어링으로, 현업 조직이 안전하게 AI를 도입하고 실무에 정착시키도록 돕습니다."*
 
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### About Me
 
-- 🎓 **Identity**: 법학적 사고(규제·논리·예외 분석)와 소프트웨어 엔지니어링을 결합하는 빌더입니다.
-- 🔭 **Current Focus**: **AX (AI Experience) Education**, **AI Agent 제한·거버넌스 시스템**, **풀스택 웹 아키텍처**
-- ⚡ **Specialty**: AI 에이전트의 작동 한계를 통제하고, 사용자와의 상호작용을 최적화하는 시스템 설계
-- 📫 **Contact**: [jungdukjoon@gmail.com](mailto:jungdukjoon@gmail.com)
+- **Enterprise AI Enablement:** Enabled **220+ practitioners** across central banking, defense, and universities—including live **OpenAI Codex** workshops at the **Bank of Korea** (~20 practitioners) and **9 Enterprise AX cohorts** (~160 team leads & staff, **4.7+/5.0** rating) at **Hanwha Systems**.
+- **Hands-On Production Builder:** Co-developing a legacy **Delphi-to-PWA** modernization with JWT auth & MSSQL directly with a company CEO (`45/45` automated tests), operating a **688-commit** fail-closed AWS EC2 execution engine, and shipping contracted Next.js commercial web apps.
+- **Reusable Field Assets & Evals:** Open-sourced [`openai-agentic-security-harness`](https://github.com/dukjoon/openai-agentic-security-harness) (OpenAI Responses API + OWASP MCP/LLM01 firewall + 90-min Workshop Playbook + Field Feedback Memo).
+- **Location & Contact:** Seoul, South Korea · [jungdukjoon@gmail.com](mailto:jungdukjoon@gmail.com)
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <div align="center">
 
-#### AI & Agent Stack
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+#### OpenAI, Agentic AI & Evaluation
+<img src="https://img.shields.io/badge/OpenAI_Responses_API-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-<img src="https://img.shields.io/badge/Grok_xAI-000000?style=for-the-badge&logo=x&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP_%2F_FastMCP-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Pydantic_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+<img src="https://img.shields.io/badge/OWASP_MCP_%2F_LLM01-111827?style=for-the-badge" />
 
-#### Languages & Core
+#### Languages & Production Web Stack
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-
-#### Frontend & UI
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-#### Backend, Infra & Tools
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+
+#### Cloud, Security & Operations
+<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite_%2F_MSSQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 
 </div>
 
 ---
 
-### 📌 Featured Projects
+### Featured Open-Source & Live Projects
 
-| 프로젝트명 | 핵심 스택 | 주요 특징 및 역할 | 바로가기 |
+| Project | Stack | Highlights | Link |
 | :--- | :--- | :--- | :---: |
-| **`limit_upcoming`** | `Python` `AI Agent` | AI 에이전트 사용자의 사용 한계 및 권한/토큰을 제어하는 거버넌스 모듈 | [Repo](https://github.com/dukjoon/limit_upcoming) |
-| **`three`** | `Three.js` `WebGL` | Three.js & WebGL 기반 인터랙티브 3D 그래픽스 및 물리 엔진 연구 | [Repo](https://github.com/dukjoon/three) |
-| **`calendar-app`** | `TypeScript` `React` | 직관적인 인터페이스와 타입 안정성을 갖춘 모던 캘린더 웹 앱 | [Repo](https://github.com/dukjoon/calendar-app) |
-| **`baekjoon`** | `Python` `Algorithms` | 효율적인 자료구조와 알고리즘 문제 해결 아카이브 | [Repo](https://github.com/dukjoon/baekjoon) |
+| **`openai-agentic-security-harness`** | `Python` `OpenAI Responses API` `Pydantic` `MCP` | Reusable enterprise enablement starter kit: OWASP MCP/LLM01 firewall, anti-circularity verifier guard, 6-scenario eval CLI, **90-Min Workshop Playbook**, and **Field Feedback Memo** (Apache 2.0 · CI Passing) | [Repo](https://github.com/dukjoon/openai-agentic-security-harness) |
+| **`real-estate-platform`** | `Next.js` `FastAPI` `Sharded SQLite` `Vercel` | Live point-in-time analytics serving 255 Korean districts via 16 SQLite shards, As-Of temporal kernel, and 187 automated tests | [Live App](https://real-estate-platform-murex-two.vercel.app/) |
+| **`matched_model`** | `Python` `GitHub Actions` `Pages` | Weekly automated benchmark comparing AI models by task profile and trade-offs | [Repo](https://github.com/dukjoon/matched_model) |
+| **`limit_upcoming`** | `Python` `AI Agent Governance` | Usage, budget, and rate-control guardrails for AI agent users | [Repo](https://github.com/dukjoon/limit_upcoming) |
+| **`dukjoon.github.io`** | `Astro` `Python` `GitHub Actions` | Automated daily AI & open-source engineering trend digest pipeline with strict guardrail validation | [Blog](https://dukjoon.github.io) |
 
 ---
 
-### 📊 GitHub Activity & Analytics
+### GitHub Activity & Analytics
 
 <div align="center">
 
@@ -132,5 +130,5 @@
 <br/>
 
 <div align="center">
-  <sub>Designed with care by <a href="https://github.com/dukjoon">@dukjoon</a></sub>
+  <sub>Maintained by <a href="https://github.com/dukjoon">@dukjoon</a> · Seoul, South Korea</sub>
 </div>
